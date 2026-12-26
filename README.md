@@ -67,8 +67,8 @@ Java와 Spring Boot를 기반으로 백엔드 서비스를 개발하고 있습�
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jaewon3640&show_icons=true&theme=transparent" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jaewon3640&layout=compact&theme=transparent" height="165"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=jaewon3640&show_icons=true&theme=transparent" height="165"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=jaewon3640&layout=compact&theme=transparent" height="165"/>
 </p>
 
 ---
